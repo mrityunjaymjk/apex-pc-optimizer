@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex PC Optimizer Pro — Windows CPU, RAM &amp; Disk Performance Suite</title>
+  <meta name="description" content="Zero-bloat Windows 10/11 optimizer. Stop CPU thermal throttling, reduce peak CPU temperatures by up to 15–20°C, purge stale node_modules & target folders, and manage startup bloat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-base: #090c14;
+      --bg-card: rgba(18, 24, 38, 0.75);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(0, 240, 255, 0.3);
+      --accent-cyan: #00f0ff;
+      --accent-emerald: #10b981;
+      --accent-blue: #3b82f6;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(0, 240, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 75%, rgba(16, 185, 129, 0.07) 0%, transparent 45%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Nav */
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      background: rgba(9, 12, 20, 0.8);
+      z-index: 50;
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(0, 240, 255, 0.16), rgba(59, 130, 246, 0.25));
+      border: 1px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a.text-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a.text-link:hover { color: #fff; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+      color: #fff;
+      box-shadow: 0 6px 24px rgba(16, 185, 129, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.5);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--border-accent);
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 84px 0 64px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(0, 240, 255, 0.1);
+      border: 1px solid var(--border-accent);
+      color: var(--accent-cyan);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 5vw, 56px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #ffffff 45%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 660px;
+      margin: 0 auto 34px;
+      color: var(--text-muted);
+      font-size: 18px;
+    }
+
+    .hero-cta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .hero-note {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    /* Stats Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 30px 0 70px;
+    }
+
+    .stat-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--accent-cyan);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .stat-box span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Features */
+    section { padding: 40px 0; }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      font-size: 15px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 24px;
+      transition: border-color 0.2s;
+    }
+
+    .feature-card:hover { border-color: var(--border-accent); }
+
+    .feature-icon {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .feature-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-card.pro {
+      border-color: var(--border-accent);
+      background: linear-gradient(180deg, rgba(0, 240, 255, 0.06) 0%, rgba(18, 24, 38, 0.85) 100%);
+      box-shadow: 0 12px 40px rgba(0, 240, 255, 0.1);
+    }
+
+    .price-amount {
+      font-size: 36px;
+      font-weight: 800;
+      margin: 12px 0 6px;
+    }
+
+    .price-amount small {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .price-list {
+      list-style: none;
+      margin: 20px 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 70px;
+      padding: 32px 0;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-dim);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover { color: #fff; }
+
+    @media (max-width: 820px) {
+      .stats-strip, .features-grid, .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links a.text-link { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </span>
+        <span>Apex PC Optimizer Pro</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" class="text-link">Features</a>
+        <a href="#pricing" class="text-link">Pricing</a>
+        <a href="https://github.com/mrityunjaymjk/apex-pc-optimizer" class="text-link" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://checkout.dodopayments.com/buy/pdt_0Nu3gWsAQf1gh" class="btn btn-primary" target="_blank" rel="noopener">Buy Pro License ($9)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">Windows 10 &amp; 11 • Zero Electron Bloat • 7-Day Free Pro Trial</div>
+      <h1>Make Your Windows PC Run Cooler, Faster &amp; Cleaner.</h1>
+      <p>Eliminate CPU thermal throttling, reduce peak CPU temperatures by up to 15–20°C, purge gigabytes of stale <code style="color:#00f0ff">node_modules</code> &amp; temp junk, and stop startup bloat—running in under 25 MB RAM.</p>
+      <div class="hero-cta">
+        <a href="https://checkout.dodopayments.com/buy/pdt_0Nu3gWsAQf1gh" class="btn btn-primary" target="_blank" rel="noopener">
+          Buy Pro License ($9)
+        </a>
+        <a href="https://github.com/mrityunjaymjk/apex-pc-optimizer/releases/latest" class="btn btn-secondary" target="_blank" rel="noopener">
+          Download Free + 7-Day Trial
+        </a>
+      </div>
+      <div class="hero-note">Instant license key &amp; portable Windows x64 download delivered via Dodo Payments.</div>
+    </section>
+
+    <div class="stats-strip">
+      <div class="stat-box"><strong>&lt;25 MB</strong><span>Native Memory Footprint</span></div>
+      <div class="stat-box"><strong>Up to 20°C</strong><span>Lower Peak Temps</span></div>
+      <div class="stat-box"><strong>100%</strong><span>Local &amp; Private Telemetry</span></div>
+      <div class="stat-box"><strong>$9</strong><span>One-Time Lifetime Pro</span></div>
+    </div>
+
+    <div style="margin: 0 auto 64px; text-align: center;">
+      <img src="screenshot.png" alt="Apex PC Optimizer Pro v2.1.0 Live Dashboard" style="width: 100%; max-width: 1040px; border-radius: 16px; border: 1px solid rgba(0, 240, 255, 0.28); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);">
+    </div>
+
+    <section id="features">
+      <h2 class="section-title">Built for Developers &amp; Power Users</h2>
+      <p class="section-sub">Everything needed to diagnose bottlenecks and reclaim wasted CPU, RAM, and SSD space.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">❄️</div>
+          <h3>Cool &amp; Quiet Anti-Throttle</h3>
+          <p>Switch instantly between Turbo, Balanced, and Cool &amp; Quiet (99% cap) profiles to silence laptop fans and prevent Event ID 37 firmware throttling.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌡️</div>
+          <h3>Live CPU Temp &amp; Health</h3>
+          <p>Tracks real-time CPU load, clock GHz, ACPI core temperatures (°C), RAM usage, and disk partitions with zero polling overhead.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🗄️</div>
+          <h3>Orphan Dev Worktree Cleaner</h3>
+          <p>Scans project folders for inactive <code style="color:#00f0ff">node_modules</code> and Java <code style="color:#00f0ff">target/</code> builds and adds roots to Windows Defender exclusions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚀</div>
+          <h3>Startup &amp; Boot Optimizer</h3>
+          <p>Inspect HKCU/HKLM startup entries with High/Medium/Low boot impact ratings and toggle heavy background updaters off safely.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Services &amp; Telemetry Debloat</h3>
+          <p>One-click controls to pause noisy background services like DiagTrack, WSearch, SysMain, and DusmSvc.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>24/7 Auto-Pilot Watchdog</h3>
+          <p>Automatically prevents pegged 100% minimum CPU states and trims standby memory whenever RAM pressure exceeds 85%.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">Simple, Lifetime Pricing</h2>
+      <p class="section-sub">Start with a full 7-day Pro trial, or unlock forever with a single payment.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <h3>Free Edition</h3>
+            <div class="price-amount">$0 <small>forever</small></div>
+            <ul class="price-list">
+              <li>✓ Live CPU, RAM, Temp &amp; Disk Monitor</li>
+              <li>✓ Temp, Browser &amp; Package Cache Cleaner</li>
+              <li>✓ Process Manager &amp; Task Killer</li>
+              <li>✓ Balanced Power Profile</li>
+            </ul>
+          </div>
+          <a href="https://github.com/mrityunjaymjk/apex-pc-optimizer/releases/latest" class="btn btn-secondary" target="_blank" rel="noopener">Get Free Edition</a>
+        </div>
+
+        <div class="price-card pro">
+          <div>
+            <h3>Pro Edition</h3>
+            <div class="price-amount">$9 <small>one-time lifetime</small></div>
+            <ul class="price-list">
+              <li>✓ Everything in Free Edition</li>
+              <li>✓ Cool &amp; Quiet (Anti-Throttle) &amp; Turbo Profiles</li>
+              <li>✓ Startup &amp; Boot Optimizer</li>
+              <li>✓ Windows Services &amp; Telemetry Debloater</li>
+              <li>✓ Orphan Dev Worktree Cleaner &amp; Defender Shield</li>
+              <li>✓ 24/7 Autonomous Auto-Pilot Watchdog</li>
+            </ul>
+          </div>
+          <a href="https://checkout.dodopayments.com/buy/pdt_0Nu3gWsAQf1gh" class="btn btn-primary" target="_blank" rel="noopener">Buy Pro License ($9)</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <div>&copy; 2026 Apex PC Optimizer Pro • Payments &amp; licensing powered by Dodo Payments</div>
+        <div style="margin-top:4px;">7-day full refund guarantee on Pro licenses • Support: <a href="mailto:mrityunjayk456@gmail.com">mrityunjayk456@gmail.com</a></div>
+      </div>
+      <div style="display:flex; gap:18px; align-items:center;">
+        <a href="https://customer.dodopayments.com" target="_blank" rel="noopener">Customer Portal</a>
+        <a href="https://github.com/mrityunjaymjk/apex-pc-optimizer/blob/main/LICENSE_EULA.txt" target="_blank" rel="noopener">EULA, Privacy &amp; Refunds</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+APEX PC OPTIMIZER PRO - END-USER LICENSE AGREEMENT (EULA)
+Version 2.0.0
+
+1. GRANT OF LICENSE
+Apex PC Optimizer Pro ("Software") is licensed, not sold.
+- Free Edition: You may use the Free Edition features (Live System Monitor, Junk Cleaner, Process Manager, Balanced Power Plan) on any personal Windows computer at no cost.
+- Pro Edition: Upon purchasing a valid Dodo Payments License Key, you are granted a non-exclusive, non-transferable license to activate and use the Pro features up to the maximum number of devices ("Activations Limit") specified on your purchase receipt.
+
+2. DEVICE ACTIVATION & TRANSFER
+- License keys are verified online via Dodo Payments. An active offline grace period of 7 days applies when internet access is unavailable.
+- You may deactivate a device at any time from within the Software's License window to transfer your activation slot to a new computer.
+- Sharing, reselling, reverse engineering, or bypassing license verification mechanisms is prohibited.
+
+3. PRIVACY & DATA COLLECTION
+- All system diagnostics, CPU/RAM/thermal metrics, process lists, and disk scans are processed 100% locally on your device.
+- No telemetry, hardware identifiers, or personal files are transmitted to third parties, except the encrypted device hostname and license key sent to Dodo Payments strictly for license activation, validation, and deactivation.
+
+4. REFUNDS & BILLING
+- All payments, taxes, invoices, and refunds are processed by Dodo Payments as Merchant of Record.
+- 7-Day Full Refund Guarantee: If you are not satisfied with Apex PC Optimizer Pro for any reason within 7 days of purchase, email mrityunjayk456@gmail.com with your order ID for a full refund.
+- If a license is refunded or a subscription is cancelled, the corresponding license key will automatically revert to the Free Edition.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY DATA LOSS OR SYSTEM DAMAGES RESULTING FROM USER-INITIATED PROCESS TERMINATION, SERVICE MODIFICATION, OR FILE DELETION.
