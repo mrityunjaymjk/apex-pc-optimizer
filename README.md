@@ -4,7 +4,7 @@
 
 🌐 **Official Website:** https://mrityunjaymjk.github.io/apex-pc-optimizer/  
 ⬇️ **Download Free + 7-Day Pro Trial:** https://github.com/mrityunjaymjk/apex-pc-optimizer/releases/latest  
-💎 **Buy Pro Lifetime License ($9):** https://checkout.dodopayments.com/buy/pdt_0Nu3gWsAQf1gh
+💎 **Buy Pro Lifetime License ($9):** https://checkout.dodopayments.com/buy/pdt_0Nu3gWsAQf1ghy1oUEPm7
 
 ![Apex PC Optimizer Pro v2.1.0 Dashboard](screenshot.png)
 
