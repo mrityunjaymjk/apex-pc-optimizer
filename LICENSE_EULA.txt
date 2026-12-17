@@ -1,24 +1,31 @@
-APEX PC OPTIMIZER PRO - END-USER LICENSE AGREEMENT (EULA)
-Version 2.0.0
+APEX PC OPTIMIZER PRO - END-USER LICENSE AGREEMENT, PRIVACY & REFUND POLICY
+Version 2.1.0 (Windows 10 / 11)
 
-1. GRANT OF LICENSE
+1. END-USER LICENSE AGREEMENT (EULA)
 Apex PC Optimizer Pro ("Software") is licensed, not sold.
-- Free Edition: You may use the Free Edition features (Live System Monitor, Junk Cleaner, Process Manager, Balanced Power Plan) on any personal Windows computer at no cost.
-- Pro Edition: Upon purchasing a valid Dodo Payments License Key, you are granted a non-exclusive, non-transferable license to activate and use the Pro features up to the maximum number of devices ("Activations Limit") specified on your purchase receipt.
+- Scope of Use: You are granted a non-exclusive, non-transferable license to use the Software on Windows 10 and Windows 11 for personal or internal commercial use.
+- Free Edition + 7-Day Trial: You may use the Free Edition features at no cost, and evaluate Pro features during the included 7-day trial.
+- Pro Edition (1 Device Activation): Each Pro license key grants 1 active device activation (delivered automatically via Dodo Payments).
+- Restrictions: You may not redistribute, resell, sublicense, rent, or reverse engineer the Software or attempt to bypass license validation mechanisms.
 
-2. DEVICE ACTIVATION & TRANSFER
-- License keys are verified online via Dodo Payments. An active offline grace period of 7 days applies when internet access is unavailable.
-- You may deactivate a device at any time from within the Software's License window to transfer your activation slot to a new computer.
-- Sharing, reselling, reverse engineering, or bypassing license verification mechanisms is prohibited.
+2. DEVICE ACTIVATION, DEACTIVATION & TRANSFER
+- License keys are verified online via Dodo Payments. An offline grace period of 7 days applies when internet access is unavailable.
+- You may deactivate your current device anytime inside the Software's License window to free your activation slot and transfer your license key to a new PC.
 
-3. PRIVACY & DATA COLLECTION
-- All system diagnostics, CPU/RAM/thermal metrics, process lists, and disk scans are processed 100% locally on your device.
-- No telemetry, hardware identifiers, or personal files are transmitted to third parties, except the encrypted device hostname and license key sent to Dodo Payments strictly for license activation, validation, and deactivation.
-
-4. REFUNDS & BILLING
+3. REFUND POLICY (7-DAY FULL REFUND GUARANTEE)
 - All payments, taxes, invoices, and refunds are processed by Dodo Payments as Merchant of Record.
-- 7-Day Full Refund Guarantee: If you are not satisfied with Apex PC Optimizer Pro for any reason within 7 days of purchase, email mrityunjayk456@gmail.com with your order ID for a full refund.
-- If a license is refunded or a subscription is cancelled, the corresponding license key will automatically revert to the Free Edition.
+- We offer a 7-day full refund guarantee on Pro lifetime licenses. If you are not satisfied for any reason within 7 days of purchase, email mrityunjayk456@gmail.com with your Dodo Payments order ID to request a full refund.
+- Upon refund or chargeback, the corresponding Pro license key is deactivated and the Software reverts to the Free Edition.
 
-5. DISCLAIMER OF WARRANTY
+4. PRIVACY POLICY
+- Local-First Execution: The Software runs locally on your machine (127.0.0.1:3737). All system metrics, CPU/RAM/thermal telemetry, process lists, and disk scans are processed strictly on your device.
+- Zero Telemetry Collection: We do not collect, store, track, or sell personal telemetry, usage analytics, or file data.
+- Third-Party Payment & Licensing: Checkout, billing, and license key activation/validation/deactivation are processed securely by Dodo Payments. Only your license key and device hostname are transmitted to Dodo Payments strictly for license verification.
+
+5. SUPPORT & CONTACT
+- Website: https://mrityunjaymjk.github.io/apex-pc-optimizer/
+- Support Email: mrityunjayk456@gmail.com
+- Customer Portal: https://customer.dodopayments.com
+
+6. DISCLAIMER OF WARRANTY
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY DATA LOSS OR SYSTEM DAMAGES RESULTING FROM USER-INITIATED PROCESS TERMINATION, SERVICE MODIFICATION, OR FILE DELETION.
